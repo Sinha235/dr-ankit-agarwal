@@ -1,0 +1,28 @@
+{
+  "rewrites": [
+    {
+      "source": "/procedure/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/concern/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/about-me",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/concerns",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/blog/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

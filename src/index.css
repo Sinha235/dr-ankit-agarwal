@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@400;500;600&family=Gilda+Display&display=swap');
+
+:root {
+  --gold-primary: #aa8453;
+  --gold-hover: #ab8a62;
+  --gold-dark: #8e6d45;
+  --gold-light: #e4a853;
+  --cream: #f8f5f0;
+  --cream-border: #f1eeeb;
+  --charcoal: #272727;
+  --charcoal-footer: #222222;
+  --text-primary: #222222;
+  --text-secondary: #666666;
+  --text-muted: #adadad;
+  --border-light: #ececec;
+  --font-sans: 'Barlow', sans-serif;
+  --font-condensed: 'Barlow Condensed', sans-serif;
+  --font-serif: 'Gilda Display', serif;
+  font: 16px/1.6 var(--font-sans);
+  color: var(--text-primary);
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: #fff;
+}
+
+img {
+  max-width: 100%;
+}
+
+a,
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+p {
+  margin: 0;
+}
