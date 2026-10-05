@@ -219,7 +219,7 @@ function AboutMePage() {
           <div className="container about-intro-inner">
             <Reveal className="about-intro-copy">
               <p className="eyebrow">About Me</p>
-              <h2>A practice built on listening.</h2>
+              <h2>A practices built on listening.</h2>
               <p>
                 Plastic surgery, to me, is not about changing who you are. It is about refining
                 what already belongs to you — restoring confidence, improving quality of life, and
