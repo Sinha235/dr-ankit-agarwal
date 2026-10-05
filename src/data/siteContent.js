@@ -1495,7 +1495,7 @@ const procedureDetails = {
       {
         title: 'Open Rhinoplasty',
         problem:
-          'Complex structural reshaping, tip work, or septal corrections that require maximum visual accuracy.',
+          'Complexs structural reshaping, tip work, or septal corrections that require maximum visual accuracy.',
         technique:
           'A tiny, zig-zag incision is made across the columella (the narrow strip of tissue separating the nostrils), allowing the surgeon to gently lift the skin.',
         result:
