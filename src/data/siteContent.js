@@ -727,40 +727,20 @@ const procedureDetails = {
     ],
     faqs: [
       {
-        q: 'Can exercise or weight loss correct gynecomastia?',
-        a: 'Weight loss can reduce excess fatty tissue in the chest, but it cannot reliably remove firm glandular tissue. Therefore surgery is required to remove the gland.',
+        q: 'Is gynecomastia surgery permanent?',
+        a: 'Results can be long-lasting when the underlying causes are appropriately addressed.',
       },
       {
-        q: 'Will there be scars?',
-        a: 'A small scar looking like an acne will be seen in the hidden area near armpit. In case of excess loose skin, scars will be planned after thorough discussion with the patient during the consultation.',
+        q: 'Is liposuction always required?',
+        a: ' Not necessarily. The treatment depends on the type and extent of tissue present.',
       },
       {
-        q: 'Is gynecomastia surgery painful?',
-        a: 'Most patients experience soreness, tightness, and swelling rather than severe pain, which gradually improves over the first few days.',
+        q: 'How long does recovery take?',
+        a: ' Recovery differs from person to person and depends on the procedure performed.',
       },
       {
-        q: 'When can I return to work?',
-        a: 'Many patients can return to desk-based work within a few days to about one week, depending on the extent of surgery and individual recovery.',
-      },
-      {
-        q: 'When can I start exercising again?',
-        a: 'Walking is encouraged early. Strenuous exercise, heavy lifting, and chest workouts are usually restricted for 6-7 weeks and resumed gradually after your surgeon reviews your recovery.',
-      },
-      {
-        q: 'Will I need to wear a compression garment?',
-        a: 'Usually, yes. A compression garment helps control swelling, supports the healing tissues, and assists the chest in settling into its new contour.',
-      },
-      {
-        q: 'When will I see the final result?',
-        a: 'The chest usually appears flatter immediately, but swelling can temporarily obscure the final contour. The result continues to refine over the following 6 months.',
-      },
-      {
-        q: 'Can gynecomastia come back after surgery?',
-        a: 'Recurrence is uncommon when the underlying glandular tissue has been adequately treated. However, significant weight gain, hormonal changes, certain medications, anabolic steroids, or other medical conditions can cause new enlargement.',
-      },
-      {
-        q: 'Does gynecomastia surgery affect nipple sensation?',
-        a: 'Temporary numbness or altered nipple sensation can occur and often improves gradually. Rarely, some sensory change may persist.',
+        q: 'When can I return to exercise?',
+        a: 'Your surgeon will advise when it is appropriate to resume physical activity.',
       },
     ],
   },
