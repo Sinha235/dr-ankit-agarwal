@@ -1581,29 +1581,21 @@ const procedureDetails = {
       'Requirement of additional surgery',
     ],
     faqs: [
-      {
-        q: 'Will rhinoplasty improve my breathing as well as my appearance?',
-        a: 'It can. When a deviated septum or internal airway obstruction is present, a septorhinoplasty straightens the internal septal cartilage to clear the breathing passages while reshaping the external nose for aesthetic balance.',
+     {
+        q: 'Is rhinoplasty painful?',
+        a: 'The procedure is performed under anaesthesia, so pain is generally controlled during surgery.',
       },
       {
-        q: 'Will there be a visible scar?',
-        a: 'In a closed rhinoplasty, all incisions are inside the nostrils, leaving no external scar. In an open rhinoplasty, the tiny zig-zag incision across the columella fades to become virtually invisible.',
+        q: 'How long does recovery take?',
+        a: ' Recovery varies depending on the procedure and individual healing.',
       },
       {
-        q: 'How long does the swelling last?',
-        a: 'Most visible swelling settles within the first few weeks, and the bridge slims down quickly. The thick skin around the nasal tip retains subtle swelling the longest, refining gradually over a full year.',
+        q: 'Can rhinoplasty improve breathing?',
+        a: ' In selected cases, nasal surgery may also address structural problems affecting breathing.',
       },
       {
-        q: 'When can I wear glasses again?',
-        a: 'To protect the healing nasal bones, heavy eyeglasses or sunglasses should not rest directly on the bridge of your nose for up to 6 weeks. Lightweight alternatives or cheek rests can be used in the interim.',
-      },
-      {
-        q: 'When can I return to work or social life?',
-        a: 'Most patients feel completely comfortable returning to desk jobs, school, and casual social outings 7 to 10 days after surgery, once the splint is removed and the majority of bruising has faded.',
-      },
-      {
-        q: 'What if I have had nose surgery before?',
-        a: 'Revision rhinoplasty addresses persistent or new concerns after previous nasal surgery. It is more complex due to scar tissue and altered anatomy, may require cartilage grafting from the septum, ear, or rib, and is commonly performed at least 12 months after the initial operation.',
+        q: 'How can I book a consultation?',
+        a: 'Contact Dr. Ankit Aggarwals clinic to schedule an appointment.',
       },
     ],
   },
