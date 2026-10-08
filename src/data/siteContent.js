@@ -3221,12 +3221,11 @@ const procedureDetails = {
   },
   'hair-restoration': {
     definition:
-      'Hair restoration is a personalised treatment approach designed to improve hair density, hairline definition and areas of thinning or baldness. Hair transplantation can permanently redistribute healthy hair follicles from areas that are resistant to hair loss — usually the back and sides of the scalp — to areas where hair has become thin or absent. The goal is a natural hairline, appropriate density, correct direction and long-term balance with your existing hair.',
+      'Hair restoration is a personalised hair loss treatment designed to restore hair density, improve hairline definition and address areas affected by thinning or baldness. Hair transplantation can permanently redistribute healthy hair follicles from areas that are resistant to hair loss, usually the back and sides of the scalp, to areas where hair has become thin or absent. The aim is to achieve a natural-looking hairline, suitable hair density, proper hair direction and long-term results that complement your existing hair.',
     whyNeeded: {
-      title: 'The best technique is not the same for everyone',
+      title: 'The best hair transplant technique is not the same for everyone',
       content:
-        'The right method depends on your individual assessment — not on marketing terminology. Hair transplantation is not simply about filling a bald area; the hairline is one of the most important parts of the procedure.',
-      points: [
+        'The most suitable hair transplant technique depends on your individual hair loss pattern, donor hair quality and long-term goals rather than a one-size-fits-all approach. Hair transplantation is not simply about filling a bald area; creating a natural-looking hairline and maintaining appropriate hair density are important parts of the procedure.: [
         'Pattern of hair loss and donor density',
         'Hair calibre, curl and scalp laxity',
         'Size of the bald area and existing hair quality',
