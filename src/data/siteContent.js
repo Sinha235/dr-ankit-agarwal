@@ -3225,8 +3225,7 @@ const procedureDetails = {
     whyNeeded: {
       title: 'The Best Hair Transplant Technique is not the Same For Everyone',
       content:
-        'The most suitable hair transplant technique depends on your individual hair loss pattern, donor hair quality and long-term goals rather than a one-size-fits-all approach. Hair transplantation is not simply about filling a bald area; creating a natural-looking hairline and maintaining appropriate hair density are important parts of the procedure.
-: [
+        'The most suitable hair transplant technique depends on your individual hair loss pattern, donor hair quality and long-term goals rather than a one-size-fits-all approach. Hair transplantation is not simply about filling a bald area; creating a natural-looking hairline and maintaining appropriate hair density are important parts of the procedure.: [
         'Pattern and extent of hair loss and donor hair density',
         'Hair calibre, natural curl and scalp laxity',
         'Size of the bald or thinning area and quality of existing hair',
